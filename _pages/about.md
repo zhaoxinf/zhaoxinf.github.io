@@ -135,11 +135,28 @@ Working Experience
 Selected Publications
 ======
 
+
 <p style="color: #d32f2f; font-weight: bold;">
   If you find that some code links are unavailable or lead to empty repositories, please visit
   <a href="https://zhaoxinf.github.io/publications/" style="color: #d32f2f; text-decoration: underline;">this page</a>
   for the latest updates. We will maintain updated releases on that page if available.
 </p>
+
+<div class="row" style="display: flex; align-items: center; margin-bottom: 20px;">
+  <div class="column left" style="flex: 1;">
+    <img align="left" width="100%" src="https://zhaoxinf.github.io/pic/eraseplus.jpg">
+  </div>
+  <div class="column middle" style="flex: 0.05;">&nbsp;</div>
+  <div class="column right" style="flex: 2;">
+    <p>
+      <strong>EraseAnything++: Enabling Concept Erasure in Rectified Flow Transformers Leveraging Multi-Object Optimization</strong><br/>
+      <strong>Zhaoxin Fan</strong>, Nanxiang Jiang, Daiheng Gao, Shiji Zhou, Wenjun Wu.<br/>
+      <em>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</em>.<br/>
+      [<a href="https://arxiv.org/pdf/2603.00978">Paper</a>]
+      [<a href="https://github.com/nxjiang-jnx/EraseAnything-PlusPlus">Code</a>]
+    </p>
+  </div>
+</div>
 
 <div class="row" style="display: flex; align-items: center; margin-bottom: 20px;">
   <div class="column left" style="flex: 1;">
