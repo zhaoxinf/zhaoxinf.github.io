@@ -7,6 +7,23 @@ author_profile: true
 
 **2026**
 
+
+<div class="row" style="display: flex; align-items: center; margin-bottom: 20px;">
+  <div class="column left" style="flex: 1;">
+    <img align="left" width="100%" src="https://zhaoxinf.github.io/pic/undress.jpg">
+  </div>
+  <div class="column middle" style="flex: 0.05;">&nbsp;</div>
+  <div class="column right" style="flex: 2;">
+    <p>
+      <strong>Undress to Redress: A Training-Free Framework for Virtual Try-On</strong><br/>
+      Zhiying Li, Junhao Wu, Yeying Jin, Daiheng Gao, Yun Ji, Kaichuan Kong, Lei Yu, Hao Xu, Kai Chen, Bruce Gu, Nana Wang, <strong>Zhaoxin Fan</strong> (corresponding author).<br/>
+      <em>ACM Transactions on Multimedia Computing, Communications, and Applications (TOMM)</em>.<br/>
+      [<a href="https://arxiv.org/pdf/2508.07680">Paper</a>]
+      [<a href="https://github.com">Code</a>]
+    </p>
+  </div>
+</div>
+
 <div class="row" style="display: flex; align-items: center; margin-bottom: 20px;">
   <div class="column left" style="flex: 1;">
     <img align="left" width="100%" src="https://zhaoxinf.github.io/pic/eraseplus.jpg">
