@@ -45,6 +45,9 @@ Looking ahead, our ultimate vision is **general embodied intelligence**: buildin
 
 News!
 ======
+*  Dem/5/2026,  Happy to annouce that 1 paper is accepted to **TOMM**!
+*  Dem/2/2026,  Happy to annouce that 2 papers are accepted to **AAAI 2027**!
+*  Nov/21/2026,  Happy to annouce that EraseAnything++ is accepted to **TPAMI**!
 *  Nov/1/2026,   Excited to annouce that 1 papers are eccepted to **AI Plus** and mathdance paper is awarded as **Best Paper** in ACM MM HUMA 2026 Workshop  !
 *  Sep/4/2026,   Excited to annouce that 2 papers are eccepted to **EMNLP** and 1 paper is accepted to **TMM** !
 *  Aug/4/2026,  Excited to annouce that we won the **Best Paper** award in TCSAUC Workshop @ UbiComp/ISWC 2026!
